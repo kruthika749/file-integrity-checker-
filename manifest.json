@@ -1,0 +1,23 @@
+{
+  "base_dir": "D:\\integritychecker.py",
+  "files": {
+    "fileintegeritychecker.py": {
+      "hashes": {
+        "sha256": "76811aecb80c67539b9e64cde4a2d7a87a1cf49b4d5627d578fb9b75ec5d9f64"
+      },
+      "mtime": 1764600755,
+      "size": 9902
+    },
+    "manifest.json": {
+      "hashes": {
+        "sha256": "2439dba3cdba13889cc03be98fb58fe8485fa27f1391b43ac4a81995bc6888cb"
+      },
+      "mtime": 1764600818,
+      "size": 340
+    }
+  },
+  "hash_algorithms": [
+    "sha256"
+  ],
+  "manifest_version": 1
+}
